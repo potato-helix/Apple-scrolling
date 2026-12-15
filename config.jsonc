@@ -1,0 +1,105 @@
+{
+  "layer": "top",
+  "position": "top",
+  "spacing": 3,
+  "height": 1,
+  "margin-top": 7,
+  "margin-left": 5,
+  "margin-right": 5,
+
+  "modules-left": ["hyprland/workspaces", "clock"],
+  "modules-center": ["mpris"],
+
+  "modules-right": [
+    "tray",
+    "wireplumber", 
+    "backlight",
+    "battery"
+  ],
+
+  "custom/tab": {
+    "format": "[Z]",
+    "on-click": "rofi -show drun"
+  },
+
+  "hyprland/workspaces": {
+    "format": "{name}",
+    "on-click": "activate",
+    "format-icons": {
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4",
+      "5": "5",
+      "6": "6",
+      "7": "7",
+      "8": "8",
+      "9": "9",
+      "10": "10",
+     },
+     "persistent-workspaces": {
+       "*": 5, // 5 workspaces by default on every monitor
+    }
+  },
+
+  "mpris": {
+    "format": " {artist} - {title} ",
+    "format-paused": "󰐊 {artist} - {title} ",
+    "max-length": 60,
+    "tooltip": true,
+    "player": "spotify"
+  },
+
+  "tray": {
+    "icon-size": 16,
+    "spacing": 6
+  },
+
+  "wireplumber": {
+    "scroll-step": 5,
+    "format": "{icon} {volume}%",
+    "format-muted": "󰝟 muted",
+    "on-click": "pavucontrol",
+    "format-icons": {
+      "default": ["󰕿", "󰖀", "󰕾"],
+      "headphones": "󰋋",
+      "headset": "󰋎"
+    }
+  },
+
+  "clock": {
+    "format": "{:%H:%M}"
+  },
+
+  "custom/lock": {
+    "format": " ",
+    "on-click": "hyprlock",
+    "tooltip": true,
+    "tooltip-format": "Lock Screen"
+  },
+  
+  "custom/sep": {
+    "format": "|",
+    "interval": "once"
+   },
+  
+  "backlight": {
+     "device": "intel_backlight",
+     "format": "{percent}% {icon}",
+     "format-icons": ["", ""]
+   },
+   "tray": {
+	"icon-size": 21,
+	"spacing": 10,
+	"icons": {
+		"blueman": "bluetooth",
+		"TelegramDesktop": "$HOME/.local/share/icons/hicolor/16x16/apps/telegram.png",
+		"spotify": false,
+		"dropbox-client-*": "dropbox"
+	},
+	"orders": {
+		"wechat": 99
+	},
+	"tooltip": false
+  }
+}
